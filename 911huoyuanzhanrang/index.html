@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911货源站_潮牌服饰一件代发_女装鞋包货源网</title>
+<meta name="description" content="911货源站是面向小微商家的服装鞋包货源平台，提供女装、潮牌、运动鞋与箱包的一件代发、现货批发与起批代拿服务，支持图片视频素材下载与24小时自动发货。">
+<meta name="keywords" content="911货源站,潮牌服饰货源,一件代发,女装批发,鞋包货源">
+<meta name="author" content="911货源站">
+<meta property="og:title" content="911货源站_潮牌服饰一件代发_女装鞋包货源网">
+<meta property="og:description" content="911货源站提供女装、潮牌、运动鞋与箱包的一件代发与现货批发服务，素材同步下载，发货动态实时可查。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23192238'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f2b23c'%3E911%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#192238;
+    --ink-2:#2d3a57;
+    --brand:#1f4fd8;
+    --brand-soft:#e8eefc;
+    --accent:#f2b23c;
+    --accent-2:#e8542f;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --line:#dfe5f0;
+    --muted:#5c6b87;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(25,34,56,.08);
+    --shadow-hi:0 16px 40px rgba(31,79,216,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{margin:0;padding:0;list-style:none;}
+  h1,h2,h3,h4{margin:0;line-height:1.35;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ---------- header ---------- */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;gap:1.2rem;min-height:68px;}
+  .logo{
+    font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+    color:var(--ink);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo span.dot{
+    display:inline-grid;place-items:center;
+    background:var(--ink);color:var(--accent);
+    font-size:.72rem;font-weight:700;padding:.18rem .4rem;border-radius:6px;letter-spacing:0;
+  }
+  nav.main-nav{margin-left:auto;}
+  nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+  nav.main-nav a{
+    display:block;padding:.5rem .8rem;border-radius:10px;
+    font-size:.95rem;color:var(--ink-2);font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none;}
+  nav.main-nav a.active{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--ink);color:#fff;border:0;
+    width:44px;height:44px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#16203a 0%,#1f4fd8 62%,#2f6ded 100%);
+    color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,7vw,5rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+    background:radial-gradient(circle at 30% 30%,rgba(242,178,60,.35),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:clamp(1.75rem,1rem + 3vw,2.9rem);font-weight:800;letter-spacing:.5px;}
+  .hero .kicker{
+    display:inline-block;background:rgba(255,255,255,.16);color:#ffe6b3;
+    padding:.28rem .8rem;border-radius:99px;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+    border:1px solid rgba(255,255,255,.24);
+  }
+  .hero p.lead{color:#dfe6fb;font-size:1.02rem;margin:1rem 0 1.6rem;max-width:44ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+  }
+  .btn:focus-visible{outline:3px solid #ffe6b3;outline-offset:2px;}
+  .btn-primary{background:var(--accent);color:#20180a;box-shadow:0 8px 22px rgba(242,178,60,.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(242,178,60,.45);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;}
+  .hero-stats div{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    border-radius:14px;padding:.9rem .8rem;text-align:center;
+  }
+  .hero-stats b{display:block;font-size:1.3rem;color:#ffe6b3;}
+  .hero-stats small{color:#cfd9f5;font-size:.78rem;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    border-radius:22px;padding:1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-card figcaption{font-size:.8rem;color:#cfd9f5;margin-top:.6rem;text-align:center;}
+
+  /* ---------- section base ---------- */
+  section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:760px;margin-bottom:2rem;}
+  .sec-head .tag{
+    display:inline-block;color:var(--brand);font-weight:800;font-size:.82rem;
+    letter-spacing:2px;text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,.6rem + 1.9vw,2.05rem);font-weight:800;}
+  .sec-head p{color:var(--muted);margin:.7rem 0 0;}
+  .muted{color:var(--muted);}
+
+  /* ---------- filter chips + cards ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    padding:.45rem 1rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px;}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;}
+
+  .card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hi);border-color:#c7d6f7;}
+  .card .thumb{position:relative;background:var(--brand-soft);}
+  .card .thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .card .fav{
+    position:absolute;top:.65rem;right:.65rem;width:38px;height:38px;border-radius:50%;
+    border:0;background:rgba(255,255,255,.9);color:var(--ink-2);cursor:pointer;
+    display:grid;place-items:center;font-size:1rem;transition:transform .18s,color .18s,background .18s;
+  }
+  .card .fav:hover{transform:scale(1.1);}
+  .card .fav[aria-pressed="true"]{background:var(--accent-2);color:#fff;}
+  .card .fav:focus-visible{outline:3px solid var(--brand);outline-offset:2px;}
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body h3{font-size:1.02rem;font-weight:800;}
+  .card-body p{font-size:.88rem;color:var(--muted);margin:0;flex:1;}
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted);}
+  .price{color:var(--accent-2);font-weight:800;font-size:.95rem;}
+  .badge{
+    display:inline-block;background:var(--brand-soft);color:var(--brand);
+    font-size:.72rem;font-weight:800;padding:.16rem .5rem;border-radius:6px;
+  }
+  .empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+  .empty-tip.show{display:block;}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.2rem;position:relative;transition:box-shadow .2s,transform .2s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .step .num{
+    display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;
+    background:var(--ink);color:var(--accent);font-weight:800;margin-bottom:.8rem;
+  }
+  .step h3{font-size:1rem;font-weight:800;margin-bottom:.4rem;}
+  .step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+  /* ---------- split content ---------- */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+  .split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .split h2{font-size:clamp(1.35rem,.6rem + 1.7vw,1.95rem);font-weight:800;margin-bottom:.8rem;}
+  .check-list{display:grid;gap:.65rem;margin-top:1.2rem;}
+  .check-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2);}
+  .check-list li::before{
+    content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+    background:var(--brand);color:#fff;font-size:.75rem;display:grid;place-items:center;margin-top:.25rem;
+  }
+
+  /* ---------- faq ---------- */
+  .faq-list{display:grid;gap:.8rem;max-width:900px;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-item h3{margin:0;}
+  .faq-q{
+    width:100%;background:none;border:0;text-align:left;cursor:pointer;
+    padding:1.05rem 3rem 1.05rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+    position:relative;line-height:1.5;
+  }
+  .faq-q::after{
+    content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--brand);transition:transform .22s;
+  }
+  .faq-q[aria-expanded="true"]::after{content:"−";}
+  .faq-q:focus-visible{outline:3px solid var(--brand-soft);outline-offset:-3px;}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.15rem;color:var(--muted);font-size:.9rem;
+  }
+  .faq-a p{margin:0 0 1rem;}
+
+  /* ---------- quote board ---------- */
+  .board{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  .board article{
+    background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);
+    border-radius:14px;padding:1.1rem 1.2rem;
+  }
+  .board h3{font-size:.98rem;font-weight:800;margin-bottom:.35rem;}
+  .board p{font-size:.87rem;color:var(--muted);margin:0;}
+  .board time{font-size:.76rem;color:var(--brand);font-weight:700;}
+
+  /* ---------- cta strip ---------- */
+  .cta-strip{
+    background:linear-gradient(120deg,#192238,#1f4fd8 70%);
+    border-radius:24px;color:#fff;padding:clamp(1.8rem,5vw,3rem);
+    display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  }
+  .cta-strip h2{font-size:clamp(1.3rem,.6rem + 1.6vw,1.85rem);font-weight:800;}
+  .cta-strip p{color:#d5ddf7;margin:.5rem 0 0;font-size:.93rem;max-width:52ch;}
+
+  /* ---------- footer ---------- */
+  footer.site-foot{background:#141c30;color:#c3cde6;padding:3rem 0 1.6rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  footer h3{color:#fff;font-size:.96rem;font-weight:800;margin-bottom:.8rem;}
+  footer a:hover,footer a:focus-visible{color:var(--accent);outline:none;}
+  footer li{font-size:.87rem;margin-bottom:.45rem;}
+  .foot-brand p{font-size:.87rem;color:#9fadc9;max-width:34ch;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8b99b8;
+  }
+
+  /* ---------- toast / back-to-top ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:99px;
+    font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:99;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #backTop{
+    position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:14px;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow-hi);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  #backTop.show{opacity:1;pointer-events:auto;}
+  #backTop:hover{transform:translateY(-3px);}
+  #backTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-card{max-width:520px;}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main-nav{
+      position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main-nav.open{max-height:420px;overflow:auto;}
+    nav.main-nav ul{flex-direction:column;padding:.7rem 5vw 1rem;gap:.2rem;}
+    nav.main-nav a{padding:.7rem .8rem;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));}
+  }
+  @media (max-width:520px){
+    .hero-stats{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .cta-strip{flex-direction:column;align-items:flex-start;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="911货源站首页">911货源站 <span class="dot">官方</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#categories">货源分区</a></li>
+        <li><a href="#flow">代发流程</a></li>
+        <li><a href="#supply">供货实力</a></li>
+        <li><a href="#board">行情速报</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">女装 · 潮牌 · 鞋包 全品类货源</span>
+        <h1>911货源站：让小微商家拿货更轻、更快、更稳</h1>
+        <p class="lead">911货源站聚焦时尚服饰与鞋包类目，支持一件代发、小单起批、现货直拍与整箱批发，同步提供原创商品图、短视频和文案素材，帮助淘宝、拼多多、抖音、快手上的卖家把选品与发货放在同一个后台完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">浏览货源分区</a>
+          <a class="btn btn-ghost" href="#flow">查看代发流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2.6万+</b><small>在售 SKU 数量</small></div>
+          <div><b>48小时</b><small>平均出货时效</small></div>
+          <div><b>7×24</b><small>订单自动推送</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="911货源站女装与潮牌货源陈列现场，衣物按色系整齐悬挂" loading="lazy">
+        <figcaption>911货源站现场实拍：春季女装与潮牌专区</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Supply Categories</span>
+        <h2>货源分区：按类目与起批方式快速筛选</h2>
+        <p>不同经营方式对货源的要求并不相同，911货源站把商品按类目、代发方式与热度重新编排，点击下方标签即可实时筛选，卡片上的爱心可标记重点商品，方便后续复盘选品。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="货源类目筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部货源</button>
+        <button class="chip" data-filter="woman" aria-pressed="false">女装</button>
+        <button class="chip" data-filter="street" aria-pressed="false">潮牌服饰</button>
+        <button class="chip" data-filter="shoes" aria-pressed="false">运动鞋</button>
+        <button class="chip" data-filter="bag" aria-pressed="false">箱包配饰</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="woman">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="911货源站春季针织开衫女装货源，柔和色调的叠穿搭配" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 春季针织开衫">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">一件代发</span>
+            <h3>春季针织开衫</h3>
+            <p>柔光针织面料，4 色 6 码齐备，支持单件代发与整手拿货，主图与短视频素材已对齐。</p>
+            <div class="meta"><span class="price">¥58 起</span><span>库存 3,200+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="911货源站潮牌印花卫衣货源，店铺陈列中的宽松款上衣" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 潮牌印花卫衣">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">现货批发</span>
+            <h3>潮牌印花卫衣</h3>
+            <p>重磅 Cotton 底布，胶印与刺绣双工艺，版型宽松，适合秋冬爆款组合上架。</p>
+            <div class="meta"><span class="price">¥96 起</span><span>库存 1,850+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shoes">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=70" alt="911货源站运动鞋款货源，红色跑鞋侧面展示鞋型细节" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 轻量运动跑鞋">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">一件代发</span>
+            <h3>轻量运动跑鞋</h3>
+            <p>EVA 中底轻量回弹，36–45 码全段供应，鞋盒与吊牌可按店铺需求更换。</p>
+            <div class="meta"><span class="price">¥128 起</span><span>库存 940+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=70" alt="911货源站通勤托特包货源，浅色皮革包体与肩带细节" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 通勤托特包">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">小单起批</span>
+            <h3>通勤托特包</h3>
+            <p>可容纳 14 寸笔电，五金件电镀加厚，三色可选，适合女装店高客单联动搭配。</p>
+            <div class="meta"><span class="price">¥72 起</span><span>库存 1,300+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="woman">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=70" alt="911货源站基础款T恤女装货源，模特上身展示白色短袖版型" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 冰感基础打底T">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">一件代发</span>
+            <h3>冰感基础打底T</h3>
+            <p>高支棉混纺，吸湿速干，作为引流款与组合套餐的基础商品，复购率高。</p>
+            <div class="meta"><span class="price">¥29 起</span><span>库存 5,600+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="911货源站街头风鸭舌帽与配饰货源，成排陈列的帽饰" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 街头棒球帽">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">爆款补货</span>
+            <h3>街头棒球帽</h3>
+            <p>做旧洗水工艺，可调节后扣，可做店铺 Logo 烫印，适合与卫衣套装搭配。</p>
+            <div class="meta"><span class="price">¥26 起</span><span>库存 2,100+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shoes">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=70" alt="911货源站休闲帆布鞋货源，黑白配色的低帮鞋面特写" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 复古低帮帆布鞋">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">一件代发</span>
+            <h3>复古低帮帆布鞋</h3>
+            <p>硫化大底耐折，多色补货频繁，适合淘宝与抖音橱窗的日常稳销款。</p>
+            <div class="meta"><span class="price">¥88 起</span><span>库存 1,420+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="911货源站双肩背包货源，深色包身与加厚肩带细节图" loading="lazy">
+            <button class="fav" aria-pressed="false" aria-label="收藏 轻量双肩包">♡</button>
+          </div>
+          <div class="card-body">
+            <span class="badge">整箱批发</span>
+            <h3>轻量双肩包</h3>
+            <p>防泼水面料，独立电脑仓，箱规 40 只，学生与通勤场景均可承接。</p>
+            <div class="meta"><span class="price">¥64 起</span><span>库存 780+</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无匹配商品，可切换其他类目查看。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Dropship Flow</span>
+        <h2>代发流程：四步把订单交给 911货源站</h2>
+        <p>从选品到售后，911货源站把复杂的供应链拆解为可预期的四个环节，订单信息一次录入即可贯穿打单、拣配与物流回传。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>选品与授权</h3>
+          <p>在货源分区按类目查看商品，确认起批方式与可售区域，提交店铺信息完成代发授权。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>素材同步</h3>
+          <p>下载匹配的原创主图、详情页与短视频，避免与同类店铺撞图，直接用于店铺上架。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>下单与拣配</h3>
+          <p>订单自动推送至履约后台，仓库按色码复核拣配，支持改地址与加急出货备注。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>发货与售后</h3>
+          <p>物流单号实时回传，退换换货由仓库统一处理，售后进度与订单保持一致可查。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="supply">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=900&q=70" alt="911货源站仓储现场，货架按类目分区，工人正在核对服饰订单" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag">Supply Strength</span>
+        <h2>供货实力：稳定库存与可控品质</h2>
+        <p class="muted">911货源站以仓储直发为基础，把选品、备货与质检放在同一链路里。热门款式保持常备库存，季节款提前两个月完成打样与备货，减少商家因断货产生的售后损失。</p>
+        <ul class="check-list">
+          <li>主推款常备库存，缺货提前在后台标注并推荐替代款式。</li>
+          <li>出货前抽检尺码、色差与拉链五金，问题件不进入发货流程。</li>
+          <li>支持小单起批与一件代发并行，商家可随销量灵活切换拿货方式。</li>
+          <li>提供统一包装物料与定制吊牌服务，便于建立店铺自身识别度。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="board">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Market Notes</span>
+        <h2>行情速报：近期供给与选品观察</h2>
+        <p>围绕 911货源站近期的出货与补货情况整理，供商家安排上新节奏时参考。</p>
+      </div>
+      <div class="board">
+        <article>
+          <time datetime="2026-12-20">2026-12-20</time>
+          <h3>冬季保暖穿搭组合补货</h3>
+          <p>加绒卫衣与厚针织裙补单完成，现可整手拿货，适合做冬日套装联动。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-14">2026-12-14</time>
+          <h3>运动鞋类目尺码结构调整</h3>
+          <p>跑鞋 37–42 码销量集中，热码库存已补足，冷门码改为预售制。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-06">2026-12-06</time>
+          <h3>箱包类目素材全面更新</h3>
+          <p>托特包与双肩包主图重拍完成，新增场景图与容量演示短视频。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>女装基础款价格带下调</h3>
+          <p>打底与内搭类目出货稳定，采买成本下降，拿货价同步下调。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题：拿货前需要确认的事</h2>
+        <p>点击问题即可展开，涵盖起批量、代发时效、素材使用与售后责任等高频疑问。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">一件代发有起批数量限制吗？</button></h3>
+          <div class="faq-a"><p>代发单无最低件数要求，按实际订单逐件出库；如需整手拿货或整箱批发，可在商品页查看对应的起批数量与阶梯价。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">下单后一般多久发货？</button></h3>
+          <div class="faq-a"><p>常备库存商品在确认订单与地址后 48 小时内完成拣配出货，预售款以商品页标注的发货周期为准，长假前会单独发布时效说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">商品图片和视频可以直接商用吗？</button></h3>
+          <div class="faq-a"><p>911货源站提供的素材均可用于合作店铺的商品展示，建议按自身店铺风格重新调整排版，避免与其他店铺出现完全相同的详情页。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">出现尺码不符或色差怎么处理？</button></h3>
+          <div class="faq-a"><p>仓库实行出货前抽检，如收到商品与描述不符，可在签收后按售后流程提交凭证，由仓库核验后安排补发或退换。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">可以定制吊牌与包装吗？</button></h3>
+          <div class="faq-a"><p>支持定制吊牌、防尘袋与外箱贴标，起订数量按单款单色计算，确认设计稿后进入打样与批量生产流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2>先拿少量样品，再决定长期合作</h2>
+          <p>把 911货源站当作轻资产起步的供应链入口：小单试销、素材复用、发货可查，把精力集中在选品与内容上。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">挑选试用货源</a>
+          <button class="btn btn-ghost" type="button" data-copy>复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>911货源站</h3>
+        <p>面向小微商家的服装鞋包货源平台，提供一件代发、小单起批与现货批发服务，素材同步下载，发货动态实时可查。</p>
+      </div>
+      <div>
+        <h3>货源导航</h3>
+        <ul>
+          <li><a href="#categories">女装货源</a></li>
+          <li><a href="#categories">潮牌服饰</a></li>
+          <li><a href="#categories">运动鞋款</a></li>
+          <li><a href="#categories">箱包配饰</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方式</h3>
+        <ul>
+          <li><a href="#flow">一件代发流程</a></li>
+          <li><a href="#flow">小单起批说明</a></li>
+          <li><a href="#supply">仓储与质检</a></li>
+          <li><a href="#faq">售后规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务时间</h3>
+        <ul>
+          <li>订单推送：7×24 小时</li>
+          <li>人工客服：08:30–21:30</li>
+          <li>客服邮箱：service@911huoyuan.example</li>
+          <li>工作日：周一至周六</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 911货源站 · 服装鞋包货源与代发服务</span>
+      <span>页面内价格与库存为示例展示，实际以沟通确认为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"911货源站",
+  "description":"911货源站是服装鞋包类目的货源与一件代发平台，提供女装、潮牌服饰、运动鞋与箱包的现货批发、小单起批与素材下载服务。",
+  "url":"https://www.911huoyuan.example/",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"春季针织开衫女装货源"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"潮牌印花卫衣货源"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"轻量运动跑鞋货源"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"一件代发有起批数量限制吗？","acceptedAnswer":{"@type":"Answer","text":"代发单无最低件数要求，按实际订单逐件出库；整手拿货与整箱批发在商品页标注起批数量与阶梯价。"}},
+    {"@type":"Question","name":"下单后一般多久发货？","acceptedAnswer":{"@type":"Answer","text":"常备库存商品在确认订单与地址后48小时内完成拣配出货，预售款以商品页标注周期为准。"}},
+    {"@type":"Question","name":"商品图片和视频可以直接商用吗？","acceptedAnswer":{"@type":"Answer","text":"货源站提供的素材可用于合作店铺商品展示，建议按自身风格调整排版以避免详情页完全雷同。"}},
+    {"@type":"Question","name":"出现尺码不符或色差怎么处理？","acceptedAnswer":{"@type":"Answer","text":"收到商品与描述不符时，按售后流程提交凭证，仓库核验后安排补发或退换。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 2. 类目筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+      showToast('已筛选：' + chip.textContent + '（' + shown + ' 件）');
+    });
+  });
+
+  /* 3. 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '♡' : '♥';
+      showToast(on ? '已取消收藏' : '已加入重点收藏');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.parentElement.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.parentElement.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 5. 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给同行');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，可以分享给同行'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 6. 回到顶部 + 滚动高亮导航 */
+  var backTop = document.getElementById('backTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function onScroll(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    showToast('已回到顶部');
+  });
+})();
+</script>
+</body>
+</html>
